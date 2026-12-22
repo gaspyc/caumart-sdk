@@ -1,0 +1,3 @@
+# Los contratos se comparan por sha256 con la copia exportada: en Windows, el checkout con
+# CRLF los cambiaba y el test los daba por distintos.
+* text=auto eol=lf
