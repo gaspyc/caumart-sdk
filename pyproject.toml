@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "caumart-sdk"
+version = "0.1.0"
+description = "Contratos y herramientas para escribir plugins de CauMart"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+# Lo único que importan los contratos (el registro ordena versiones con packaging).
+dependencies = ["packaging"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+caumart = "caumart_sdk.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+caumart_sdk = ["servidor/bibliotecas.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

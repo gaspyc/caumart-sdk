@@ -1,0 +1,13 @@
+{
+  "companymanager_commit": "dc8a29ff2376c46a407ffd70d441d040c21f1e39",
+  "con_cambios_sin_commit": true,
+  "archivos": {
+    "companymanager/adapters/base.py": "c7e67f1cd35697b26b29e83771da8a4d26da8324a61e049dc16a9adb454a61f5",
+    "companymanager/adapters/registry.py": "e1dbef85af964ecf6e694fc4127e70c264ce04356b23f4a127a37500e214fe26",
+    "companymanager/modules/core/pricing/adapters/base.py": "d511cb4d072a158790049b06c62eb68ab3d00ac3fe18c55f20c4ab134e8ee0e8",
+    "companymanager/modules/core/pricing/adapters/snapshot.py": "14d122643036410c67c7b2c6083a7c34d4be10bad9114127669139ae3b1d55d6",
+    "companymanager/modules/system/marketplace/infrastructure/plugin_zip.py": "519d469440f87b0c9e23d59f4404dcd08e9b4a05c499f507b6f89ea143bd4d85",
+    "companymanager/modules/system/marketplace/infrastructure/policy.py": "2f9f1608e9cae589d68fad299f968db14cd9fafb2ae4f6bee084e5f9eea52b95",
+    "companymanager/adapters/permissions.py": "5160879fc21502381bd46b520ec4b826c497c62f3851f776e0765254640e6f6a"
+  }
+}

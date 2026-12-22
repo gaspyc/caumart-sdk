@@ -1,0 +1,14 @@
+{
+  "unique_slug": "ejemplo.lleva-3-paga-2",
+  "name": "Lleva 3, paga 2 (ejemplo)",
+  "version": "1.0.0",
+  "role": "pricing",
+  "category": "pricing",
+  "main_class": "LlevaTresPagaDos",
+  "author": "CauMart",
+  "description": "Cada tres unidades del mismo producto, una sale gratis. El descuento se reparte en el precio unitario del renglón.",
+  "support_email": "tu-correo@example.com",
+  "price": 0,
+  "currency": "ARS",
+  "permissions": []
+}

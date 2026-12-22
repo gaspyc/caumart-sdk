@@ -1,0 +1,14 @@
+{
+  "unique_slug": "ejemplo.lista-csv",
+  "name": "Lista de precios en CSV (ejemplo)",
+  "version": "1.0.0",
+  "role": "extractor",
+  "category": "adapter",
+  "main_class": "ListaCsvAdapter",
+  "author": "CauMart",
+  "description": "Importa productos y dos escalas de precio desde un CSV con columnas sku, nombre, categoria, marca, precio y precio_x12.",
+  "support_email": "tu-correo@example.com",
+  "price": 0,
+  "currency": "ARS",
+  "permissions": []
+}

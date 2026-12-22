@@ -1,0 +1,58 @@
+{
+  "business_id": 1,
+  "cart_items": [
+    {
+      "product_id": 10,
+      "sku": "YERBA_1KG",
+      "quantity": 3
+    },
+    {
+      "product_id": 11,
+      "sku": "AZUCAR_1KG",
+      "quantity": 2
+    },
+    {
+      "product_id": 12,
+      "sku": "CAFE_500",
+      "quantity": 7
+    }
+  ],
+  "prices": [
+    {
+      "product_id": 10,
+      "amount": 4250,
+      "currency": "ARS",
+      "min_quantity": 1,
+      "max_quantity": 11,
+      "base_percentage": null,
+      "inherited": false
+    },
+    {
+      "product_id": 10,
+      "amount": 3900,
+      "currency": "ARS",
+      "min_quantity": 12,
+      "max_quantity": null,
+      "base_percentage": null,
+      "inherited": false
+    },
+    {
+      "product_id": 11,
+      "amount": 1350.5,
+      "currency": "ARS",
+      "min_quantity": 1,
+      "max_quantity": null,
+      "base_percentage": null,
+      "inherited": false
+    },
+    {
+      "product_id": 12,
+      "amount": 7800,
+      "currency": "ARS",
+      "min_quantity": 1,
+      "max_quantity": null,
+      "base_percentage": null,
+      "inherited": true
+    }
+  ]
+}
