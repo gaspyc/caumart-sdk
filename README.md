@@ -15,7 +15,7 @@ Un plugin es una carpeta con dos archivos obligatorios, `manifest.json` y `adapt
 Hace falta Python 3.11 o más nuevo.
 
 ```bash
-git clone <este repo>
+git clone https://github.com/gaspyc/caumart-sdk.git
 cd caumart-sdk
 python -m venv .venv && . .venv/bin/activate
 pip install -e .
